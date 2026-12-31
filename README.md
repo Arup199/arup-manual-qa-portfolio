@@ -6,7 +6,7 @@ West Bengal, India
 Email: arupmandal029@gmail.com  
 Phone: +91 9064296649  
 LinkedIn: [Add your LinkedIn URL]  
-Resume: [Add your resume PDF to this repository and link it here]
+Resume: [Download My Resume](Arup-Kumar-Mandal-Resume.pdf)
 
 ---
 
